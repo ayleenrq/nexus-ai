@@ -1,6 +1,6 @@
 import { ArrowUpRight, Play } from 'lucide-react';
 import { motion } from 'motion/react';
-import videoSrc from '../assets/veo-3.mp4';
+import videoSrc from '../assets/veo-4.mp4';
 
 export default function VideoFeatureSection() {
     return (
